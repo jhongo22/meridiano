@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 620" width="620" height="620">
+
+  <defs>
+    <!-- Fine diagonal engraving hatching patterns -->
+    <pattern id="hatch45" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#2b3a30" stroke-width="0.95" stroke-opacity="0.72"/>
+    </pattern>
+    <pattern id="hatch45Dense" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <line x1="0" y1="0" x2="0" y2="3.4" stroke="#2b3a30" stroke-width="1.05" stroke-opacity="0.88"/>
+    </pattern>
+    <pattern id="crossHatch" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4.2" y2="4.2" stroke="#2b3a30" stroke-width="0.95" stroke-opacity="0.82"/>
+      <line x1="4.2" y1="0" x2="0" y2="4.2" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.65"/>
+    </pattern>
+    <pattern id="crossHatchDense" width="3.2" height="3.2" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="3.2" y2="3.2" stroke="#2b3a30" stroke-width="1.15" stroke-opacity="0.92"/>
+      <line x1="3.2" y1="0" x2="0" y2="3.2" stroke="#2b3a30" stroke-width="1.05" stroke-opacity="0.82"/>
+    </pattern>
+    <pattern id="horizHatch" width="6" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="2" x2="6" y2="2" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.55"/>
+    </pattern>
+    <pattern id="vertHatch" width="4.2" height="8" patternUnits="userSpaceOnUse">
+      <line x1="2" y1="0" x2="2" y2="8" stroke="#2b3a30" stroke-width="0.9" stroke-opacity="0.65"/>
+    </pattern>
+    <pattern id="brickHatch" width="16" height="9" patternUnits="userSpaceOnUse">
+      <rect width="16" height="9" fill="#ffffff"/>
+      <path d="M0 0 H16 M0 4.5 H16 M8 0 V4.5 M0 4.5 V9 M16 4.5 V9" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.72" fill="none"/>
+    </pattern>
+    <pattern id="stipple" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="2" r="0.7" fill="#2b3a30" fill-opacity="0.65"/>
+      <circle cx="5" cy="5.2" r="0.6" fill="#2b3a30" fill-opacity="0.55"/>
+      <circle cx="5.2" cy="1.2" r="0.5" fill="#2b3a30" fill-opacity="0.4"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+<ellipse cx="310" cy="522" rx="165" ry="20" fill="url(#horizHatch)" stroke="#2b3a30" stroke-width="1" stroke-opacity="0.45"/>
+<g transform="translate(176.0,506.0) rotate(-18.0) scale(0.92)">
+<path d="M0,0 Q-9.0,-105.0 -18.0,-210.0" fill="none" stroke="#2b3a30" stroke-width="1.7"/>
+<path d="M2.2,0 Q-7.0,-105.0 -16.4,-210.0" fill="none" stroke="#2b3a30" stroke-width="0.9" stroke-opacity="0.6"/>
+<g transform="translate(-9.7,-77.6) rotate(-28.5)">
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 C4.0,-15 3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q-3.0,-38 -1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-3.3,-77.6) rotate(19.5)">
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 C-4.0,-15 -3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q3.0,-38 1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-11.1,-93.9) rotate(-33.5)">
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 C4.0,-15 3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q-3.0,-38 -1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-4.7,-93.9) rotate(24.5)">
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 C-4.0,-15 -3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q3.0,-38 1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-12.5,-110.2) rotate(-28.5)">
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 C4.0,-15 3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q-3.0,-38 -1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-6.1,-110.2) rotate(19.5)">
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 C-4.0,-15 -3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q3.0,-38 1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-13.9,-126.4) rotate(-33.5)">
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 C4.0,-15 3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q-3.0,-38 -1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-7.5,-126.4) rotate(24.5)">
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 C-4.0,-15 -3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q3.0,-38 1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-15.3,-142.7) rotate(-28.5)">
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 C4.0,-15 3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q-3.0,-38 -1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-8.9,-142.7) rotate(19.5)">
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 C-4.0,-15 -3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q3.0,-38 1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-16.7,-159.0) rotate(-33.5)">
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 C4.0,-15 3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q-3.0,-38 -1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-10.3,-159.0) rotate(24.5)">
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 C-4.0,-15 -3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q3.0,-38 1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-18.1,-175.2) rotate(-28.5)">
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 C4.0,-15 3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q-3.0,-38 -1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-11.6,-175.2) rotate(19.5)">
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 C-4.0,-15 -3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q3.0,-38 1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-19.4,-191.5) rotate(-33.5)">
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 C4.0,-15 3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q-3.0,-38 -1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-13.0,-191.5) rotate(24.5)">
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 C-4.0,-15 -3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q3.0,-38 1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-20.8,-207.8) rotate(-28.5)">
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 C4.0,-15 3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C-6.0,-5 -5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q-3.0,-38 -1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+<g transform="translate(-14.4,-207.8) rotate(19.5)">
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 C-4.0,-15 -3.0,-5 0,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.25"/>
+<path d="M0,0 C6.0,-5 5.0,-15 0,-21 Z" fill="url(#hatch45Dense)" opacity="0.65"/>
+<path d="M0,-21 Q3.0,-38 1.5,-58" fill="none" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.85"/>
+</g>
+</g>
+<g transform="translate(208,456)">
+<ellipse cx="18.7" cy="0.0" rx="10.9" ry="4.7" transform="rotate(0 18.7 0.0)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="16.2" cy="9.4" rx="10.9" ry="4.7" transform="rotate(30 16.2 9.4)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="9.4" cy="16.2" rx="10.9" ry="4.7" transform="rotate(60 9.4 16.2)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="0.0" cy="18.7" rx="10.9" ry="4.7" transform="rotate(90 0.0 18.7)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="-9.4" cy="16.2" rx="10.9" ry="4.7" transform="rotate(120 -9.4 16.2)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="-16.2" cy="9.4" rx="10.9" ry="4.7" transform="rotate(150 -16.2 9.4)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="-18.7" cy="0.0" rx="10.9" ry="4.7" transform="rotate(180 -18.7 0.0)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="-16.2" cy="-9.4" rx="10.9" ry="4.7" transform="rotate(210 -16.2 -9.4)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="-9.4" cy="-16.2" rx="10.9" ry="4.7" transform="rotate(240 -9.4 -16.2)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="-0.0" cy="-18.7" rx="10.9" ry="4.7" transform="rotate(270 -0.0 -18.7)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="9.4" cy="-16.2" rx="10.9" ry="4.7" transform="rotate(300 9.4 -16.2)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="16.2" cy="-9.4" rx="10.9" ry="4.7" transform="rotate(330 16.2 -9.4)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<circle r="8.3" fill="url(#crossHatch)" stroke="#2b3a30" stroke-width="1.5"/>
+</g>
+<g transform="translate(434,358)">
+<ellipse cx="15.8" cy="0.0" rx="9.2" ry="4.0" transform="rotate(0 15.8 0.0)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="13.7" cy="7.9" rx="9.2" ry="4.0" transform="rotate(30 13.7 7.9)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="7.9" cy="13.7" rx="9.2" ry="4.0" transform="rotate(60 7.9 13.7)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="0.0" cy="15.8" rx="9.2" ry="4.0" transform="rotate(90 0.0 15.8)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="-7.9" cy="13.7" rx="9.2" ry="4.0" transform="rotate(120 -7.9 13.7)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="-13.7" cy="7.9" rx="9.2" ry="4.0" transform="rotate(150 -13.7 7.9)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="-15.8" cy="0.0" rx="9.2" ry="4.0" transform="rotate(180 -15.8 0.0)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="-13.7" cy="-7.9" rx="9.2" ry="4.0" transform="rotate(210 -13.7 -7.9)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="-7.9" cy="-13.7" rx="9.2" ry="4.0" transform="rotate(240 -7.9 -13.7)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="-0.0" cy="-15.8" rx="9.2" ry="4.0" transform="rotate(270 -0.0 -15.8)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="7.9" cy="-13.7" rx="9.2" ry="4.0" transform="rotate(300 7.9 -13.7)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<ellipse cx="13.7" cy="-7.9" rx="9.2" ry="4.0" transform="rotate(330 13.7 -7.9)" fill="#ffffff" stroke="#2b3a30" stroke-width="1.3"/>
+<circle r="7.0" fill="url(#crossHatch)" stroke="#2b3a30" stroke-width="1.5"/>
+</g>
+<g transform="translate(425,470) rotate(12)">
+<path d="M-44,-22 L0,-44 L44,-22 L44,22 L0,44 L-44,22 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="2"/>
+<polygon points="-9.3,-5.0 -18.0,0.0 -26.7,-5.0 -26.7,-15.0 -18.0,-20.0 -9.3,-15.0" fill="url(#hatch45)" stroke="#2b3a30" stroke-width="1.3"/>
+<polygon points="8.7,-15.0 0.0,-10.0 -8.7,-15.0 -8.7,-25.0 -0.0,-30.0 8.7,-25.0" fill="url(#hatch45)" stroke="#2b3a30" stroke-width="1.3"/>
+<polygon points="26.7,-5.0 18.0,0.0 9.3,-5.0 9.3,-15.0 18.0,-20.0 26.7,-15.0" fill="url(#hatch45)" stroke="#2b3a30" stroke-width="1.3"/>
+<polygon points="-9.3,17.0 -18.0,22.0 -26.7,17.0 -26.7,7.0 -18.0,2.0 -9.3,7.0" fill="url(#hatch45)" stroke="#2b3a30" stroke-width="1.3"/>
+<polygon points="8.7,7.0 0.0,12.0 -8.7,7.0 -8.7,-3.0 -0.0,-8.0 8.7,-3.0" fill="url(#hatch45)" stroke="#2b3a30" stroke-width="1.3"/>
+<polygon points="26.7,17.0 18.0,22.0 9.3,17.0 9.3,7.0 18.0,2.0 26.7,7.0" fill="url(#hatch45)" stroke="#2b3a30" stroke-width="1.3"/>
+<polygon points="8.7,29.0 0.0,34.0 -8.7,29.0 -8.7,19.0 -0.0,14.0 8.7,19.0" fill="url(#hatch45)" stroke="#2b3a30" stroke-width="1.3"/>
+</g>
+<ellipse cx="305" cy="508" rx="64" ry="12" fill="url(#hatch45)" stroke="#2b3a30" stroke-width="2"/>
+<path d="M294,358 C297,418 297,462 290,504 H320 C313,462 313,418 316,358 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="2"/>
+<path d="M222,162 C214,260 226,356 305,362 C384,356 396,260 388,162 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="2.2"/>
+<path d="M220,214 C222,285 242,350 305,356 C368,350 388,285 390,214 Z" fill="url(#vertHatch)" opacity="0.52"/>
+<path d="M335,214 C338,275 330,335 305,356 C368,350 388,285 390,214 Z" fill="url(#hatch45)" opacity="0.5"/>
+<path d="M220,214 Q305,226 390,214 L388,162 Q305,174 222,162 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="1.8"/>
+<ellipse cx="305" cy="162" rx="83" ry="12" fill="none" stroke="#2b3a30" stroke-width="1.8"/>
+<path d="M242,235 C242,276 254,316 276,336" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round"/>
+</svg>

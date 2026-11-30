@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 620" width="620" height="620">
+
+  <defs>
+    <!-- Fine diagonal engraving hatching patterns -->
+    <pattern id="hatch45" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#2b3a30" stroke-width="0.95" stroke-opacity="0.72"/>
+    </pattern>
+    <pattern id="hatch45Dense" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <line x1="0" y1="0" x2="0" y2="3.4" stroke="#2b3a30" stroke-width="1.05" stroke-opacity="0.88"/>
+    </pattern>
+    <pattern id="crossHatch" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4.2" y2="4.2" stroke="#2b3a30" stroke-width="0.95" stroke-opacity="0.82"/>
+      <line x1="4.2" y1="0" x2="0" y2="4.2" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.65"/>
+    </pattern>
+    <pattern id="crossHatchDense" width="3.2" height="3.2" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="3.2" y2="3.2" stroke="#2b3a30" stroke-width="1.15" stroke-opacity="0.92"/>
+      <line x1="3.2" y1="0" x2="0" y2="3.2" stroke="#2b3a30" stroke-width="1.05" stroke-opacity="0.82"/>
+    </pattern>
+    <pattern id="horizHatch" width="6" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="2" x2="6" y2="2" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.55"/>
+    </pattern>
+    <pattern id="vertHatch" width="4.2" height="8" patternUnits="userSpaceOnUse">
+      <line x1="2" y1="0" x2="2" y2="8" stroke="#2b3a30" stroke-width="0.9" stroke-opacity="0.65"/>
+    </pattern>
+    <pattern id="brickHatch" width="16" height="9" patternUnits="userSpaceOnUse">
+      <rect width="16" height="9" fill="#ffffff"/>
+      <path d="M0 0 H16 M0 4.5 H16 M8 0 V4.5 M0 4.5 V9 M16 4.5 V9" stroke="#2b3a30" stroke-width="0.85" stroke-opacity="0.72" fill="none"/>
+    </pattern>
+    <pattern id="stipple" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="2" r="0.7" fill="#2b3a30" fill-opacity="0.65"/>
+      <circle cx="5" cy="5.2" r="0.6" fill="#2b3a30" fill-opacity="0.55"/>
+      <circle cx="5.2" cy="1.2" r="0.5" fill="#2b3a30" fill-opacity="0.4"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+<ellipse cx="310" cy="522" rx="165" ry="20" fill="url(#horizHatch)" stroke="#2b3a30" stroke-width="1" stroke-opacity="0.45"/>
+<path d="M392,250 C425,290 448,370 434,492 L468,484 C478,365 456,282 422,240 Z" fill="url(#vertHatch)" stroke="#2b3a30" stroke-width="2"/>
+<path d="M402,262 C432,305 450,382 440,485" fill="none" stroke="#2b3a30" stroke-width="1.1"/>
+<ellipse cx="290" cy="508" rx="66" ry="12" fill="url(#hatch45)" stroke="#2b3a30" stroke-width="2"/>
+<rect x="278" y="425" width="24" height="78" fill="#ffffff" stroke="#2b3a30" stroke-width="2"/>
+<path d="M226,188 C206,245 196,320 218,378 C236,420 266,432 290,432 C314,432 344,420 362,378 C384,320 374,245 354,188 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="2.2"/>
+<path d="M217,246 C203,294 202,340 220,378 C238,415 266,426 290,426 C314,426 342,415 360,378 C378,340 377,294 363,246 Z" fill="url(#crossHatchDense)" opacity="0.92"/>
+<path d="M217,246 C248,258 332,258 363,246 C362,216 355,196 348,186 C322,194 258,194 232,186 C225,196 218,216 217,246 Z" fill="url(#stipple)" stroke="#2b3a30" stroke-width="1.8"/>
+<ellipse cx="290" cy="188" rx="64" ry="11" fill="#ffffff" stroke="#2b3a30" stroke-width="1.8"/>
+<path d="M236,265 C224,308 228,348 248,386" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round"/>
+<g transform="translate(178,472) rotate(-25)">
+<path d="M-42,0 C-22,-22 22,-22 44,0 C22,22 -22,22 -42,0 Z" fill="#ffffff" stroke="#2b3a30" stroke-width="2"/>
+<path d="M-36,0 Q0,-10 36,0 M-32,4 Q0,12 32,4" fill="none" stroke="#2b3a30" stroke-width="1.2"/>
+<ellipse cx="-16" cy="0" rx="6" ry="4.5" fill="url(#crossHatch)" stroke="#2b3a30" stroke-width="1.1"/>
+<ellipse cx="0" cy="0" rx="6" ry="4.5" fill="url(#crossHatch)" stroke="#2b3a30" stroke-width="1.1"/>
+<ellipse cx="16" cy="0" rx="6" ry="4.5" fill="url(#crossHatch)" stroke="#2b3a30" stroke-width="1.1"/>
+</g>
+<g transform="translate(385,495) rotate(20)"><ellipse rx="11" ry="8" fill="url(#crossHatchDense)" stroke="#2b3a30" stroke-width="1.5"/><path d="M-9,0 Q0,3 9,0" stroke="#ffffff" stroke-width="1.2" fill="none"/></g>
+<g transform="translate(412,505) rotate(-35)"><ellipse rx="11" ry="8" fill="url(#crossHatchDense)" stroke="#2b3a30" stroke-width="1.5"/><path d="M-9,0 Q0,3 9,0" stroke="#ffffff" stroke-width="1.2" fill="none"/></g>
+<g transform="translate(432,488) rotate(12)"><ellipse rx="11" ry="8" fill="url(#crossHatchDense)" stroke="#2b3a30" stroke-width="1.5"/><path d="M-9,0 Q0,3 9,0" stroke="#ffffff" stroke-width="1.2" fill="none"/></g>
+</svg>
