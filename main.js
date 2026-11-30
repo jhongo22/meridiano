@@ -1,8 +1,11 @@
-/* Cervecería Artesanal Meridiano — Interacciones accesibles mínimas */
+/* Cervecería Artesanal Meridiano — Animación del viaducto, parallax sutil y controles */
 (() => {
   "use strict";
 
-  // 1. Año dinámico en footer
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.documentElement.classList.add("js-anim");
+
+  // 1. Año dinámico
   const yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
@@ -40,7 +43,7 @@
     });
   }
 
-  // 3. Filtro editorial por familia de cerveza
+  // 3. Filtro editorial de cervezas
   const filterBtns = document.querySelectorAll("[data-filter]");
   const beerCards = document.querySelectorAll(".beer-card");
   const countAnnounce = document.getElementById("beerCount");
@@ -52,10 +55,12 @@
 
       let visible = 0;
       beerCards.forEach((card) => {
-        const group = card.getAttribute("data-group");
-        const show = target === "todas" || group === target;
+        const show = target === "todas" || card.getAttribute("data-group") === target;
         card.hidden = !show;
-        if (show) visible += 1;
+        if (show) {
+          card.classList.add("is-visible");
+          visible += 1;
+        }
       });
 
       if (countAnnounce) {
@@ -64,7 +69,7 @@
     });
   });
 
-  // 4. Estado en vivo del taproom según hora de Bogotá
+  // 4. Estado en vivo Taproom Bogotá
   const openStatus = document.getElementById("openStatus");
   if (openStatus) {
     try {
@@ -76,28 +81,191 @@
         hour12: false,
       });
       const parts = Object.fromEntries(fmt.formatToParts(new Date()).map((p) => [p.type, p.value]));
-      const day = parts.weekday;
       const mins = parseInt(parts.hour, 10) * 60 + parseInt(parts.minute, 10);
-
       const schedule = {
         Mon: null,
-        Tue: [15 * 60, 22 * 60 + 30],
-        Wed: [15 * 60, 22 * 60 + 30],
-        Thu: [15 * 60, 22 * 60 + 30],
-        Fri: [13 * 60, 23 * 60 + 30],
-        Sat: [13 * 60, 23 * 60 + 30],
-        Sun: [13 * 60, 20 * 60],
+        Tue: [900, 1350],
+        Wed: [900, 1350],
+        Thu: [900, 1350],
+        Fri: [780, 1410],
+        Sat: [780, 1410],
+        Sun: [780, 1200],
       };
-
-      const slot = schedule[day];
+      const slot = schedule[parts.weekday];
       const textEl = openStatus.querySelector("span:last-child");
-      if (slot && mins >= slot[0] && mins < slot[1]) {
-        textEl.textContent = "Taproom abierto ahora · Quinta Camacho";
-      } else {
-        textEl.textContent = "Taproom cerrado ahora · Abre Mar 3:00 p. m.";
+      if (textEl) {
+        textEl.textContent =
+          slot && mins >= slot[0] && mins < slot[1]
+            ? "Taproom abierto ahora · Quinta Camacho"
+            : "Taproom cerrado ahora · Abre Mar 3:00 p. m.";
       }
-    } catch (_) {
-      // Mantiene el texto estático accesible por defecto
-    }
+    } catch (_) {}
   }
+
+  // 5. Coreografía sutil al hacer scroll
+  const reveals = document.querySelectorAll("[data-reveal]");
+  if (!reducedMotion && "IntersectionObserver" in window && reveals.length) {
+    const revObs = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
+    );
+    reveals.forEach((el) => revObs.observe(el));
+  } else {
+    reveals.forEach((el) => el.classList.add("is-visible"));
+  }
+
+  // 6. Parallax suave en el grabado del Hero
+  const heroBox = document.getElementById("heroVisual");
+  const heroSvg = heroBox ? heroBox.querySelector(".hero-svg") : null;
+  if (heroBox && heroSvg && !reducedMotion && window.matchMedia("(pointer: fine)").matches) {
+    heroBox.addEventListener("pointermove", (e) => {
+      const r = heroBox.getBoundingClientRect();
+      const nx = (e.clientX - r.left) / r.width - 0.5;
+      const ny = (e.clientY - r.top) / r.height - 0.5;
+      heroSvg.style.setProperty("--px", `${(nx * 10).toFixed(2)}px`);
+      heroSvg.style.setProperty("--py", `${(ny * 8).toFixed(2)}px`);
+    });
+    heroBox.addEventListener("pointerleave", () => {
+      heroSvg.style.setProperty("--px", "0px");
+      heroSvg.style.setProperty("--py", "0px");
+    });
+  }
+
+  // 7. Escena animada del Footer (carruaje con caballos al trote cruzando el puente)
+  (() => {
+    const scene = document.querySelector(".footer__scene");
+    const coach = document.getElementById("meridianCoach");
+    if (!scene || !coach) return;
+
+    const wheelRear = document.querySelector("#wheelRear .wheel-spin");
+    const wheelFront = document.querySelector("#wheelFront .wheel-spin");
+    const hABody = document.getElementById("horseABody");
+    const hBBody = document.getElementById("horseBBody");
+    const legs = [
+      document.getElementById("horseAFL"),
+      document.getElementById("horseAFR"),
+      document.getElementById("horseAHL"),
+      document.getElementById("horseAHR"),
+      document.getElementById("horseBFL"),
+      document.getElementById("horseBFR"),
+      document.getElementById("horseBHL"),
+      document.getElementById("horseBHR"),
+    ];
+    const dustGroup = document.getElementById("coachDust");
+
+    const dustItems = [];
+    if (dustGroup) {
+      for (let i = 0; i < 6; i++) {
+        const el = document.createElementNS("http://www.w3.org/2000/svg", "ellipse");
+        el.setAttribute("rx", "7");
+        el.setAttribute("ry", "3.5");
+        el.setAttribute("stroke-width", "1");
+        el.setAttribute("stroke-dasharray", "3 2");
+        el.setAttribute("opacity", "0");
+        dustGroup.appendChild(el);
+        dustItems.push({ el, phase: i / 6 });
+      }
+    }
+
+    if (reducedMotion) {
+      coach.setAttribute("transform", "translate(740, 300)");
+      return;
+    }
+
+    const CYCLE_MS = 18000;
+    const ENTER_DELAY = 0.04;
+    const EXIT_AT = 0.96;
+    const START_X = -240;
+    const END_X = 1860;
+
+    let rafId = null;
+    let startTime = null;
+    let lastPausedElapsed = 0;
+
+    function renderFrame(now) {
+      if (startTime === null) startTime = now - lastPausedElapsed;
+      const elapsed = (now - startTime) % CYCLE_MS;
+      lastPausedElapsed = elapsed;
+      const u = elapsed / CYCLE_MS;
+
+      if (u < ENTER_DELAY || u > EXIT_AT) {
+        coach.setAttribute("transform", `translate(${START_X}, 300)`);
+      } else {
+        const p = (u - ENTER_DELAY) / (EXIT_AT - ENTER_DELAY);
+        const x = START_X + (END_X - START_X) * p;
+        const trotPhase = elapsed * 0.014;
+        const bounce = Math.abs(Math.sin(trotPhase)) * 1.4;
+        coach.setAttribute("transform", `translate(${x.toFixed(1)}, ${(300 - bounce * 0.45).toFixed(2)})`);
+
+        const dist = x - START_X;
+        const rearDeg = ((dist / (2 * Math.PI * 17)) * 360) % 360;
+        const frontDeg = ((dist / (2 * Math.PI * 15)) * 360) % 360;
+        if (wheelRear) wheelRear.setAttribute("transform", `rotate(${rearDeg.toFixed(1)})`);
+        if (wheelFront) wheelFront.setAttribute("transform", `rotate(${frontDeg.toFixed(1)})`);
+
+        const swing = Math.sin(trotPhase) * 20;
+        const opp = Math.sin(trotPhase + Math.PI) * 20;
+        if (hABody) hABody.setAttribute("transform", `translate(0, ${(-Math.abs(Math.sin(trotPhase)) * 1.6).toFixed(2)})`);
+        if (hBBody) hBBody.setAttribute("transform", `translate(0, ${(-Math.abs(Math.cos(trotPhase)) * 1.5).toFixed(2)})`);
+
+        if (legs[0]) legs[0].setAttribute("transform", `rotate(${swing.toFixed(1)})`);
+        if (legs[1]) legs[1].setAttribute("transform", `rotate(${opp.toFixed(1)})`);
+        if (legs[2]) legs[2].setAttribute("transform", `rotate(${(opp * 0.9).toFixed(1)})`);
+        if (legs[3]) legs[3].setAttribute("transform", `rotate(${(swing * 0.9).toFixed(1)})`);
+
+        if (legs[4]) legs[4].setAttribute("transform", `rotate(${(opp * 0.95).toFixed(1)})`);
+        if (legs[5]) legs[5].setAttribute("transform", `rotate(${(swing * 0.95).toFixed(1)})`);
+        if (legs[6]) legs[6].setAttribute("transform", `rotate(${(swing * 0.85).toFixed(1)})`);
+        if (legs[7]) legs[7].setAttribute("transform", `rotate(${(opp * 0.85).toFixed(1)})`);
+
+        dustItems.forEach((d, idx) => {
+          const dp = (elapsed * 0.0009 + d.phase) % 1;
+          const dx = -152 - dp * 58 - idx * 4;
+          const dy = -4 - Math.sin(dp * Math.PI) * 14 - (idx % 2) * 3;
+          const sc = 0.7 + dp * 1.1;
+          const op = Math.sin(dp * Math.PI) * 0.42;
+          d.el.setAttribute("cx", dx.toFixed(1));
+          d.el.setAttribute("cy", dy.toFixed(1));
+          d.el.setAttribute("rx", (6 * sc).toFixed(1));
+          d.el.setAttribute("ry", (2.8 * sc).toFixed(1));
+          d.el.setAttribute("opacity", op.toFixed(2));
+        });
+      }
+
+      rafId = requestAnimationFrame(renderFrame);
+    }
+
+    function start() {
+      if (rafId === null) {
+        startTime = null;
+        rafId = requestAnimationFrame(renderFrame);
+      }
+    }
+
+    function stop() {
+      if (rafId !== null) {
+        cancelAnimationFrame(rafId);
+        rafId = null;
+      }
+    }
+
+    if ("IntersectionObserver" in window) {
+      const obs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => (e.isIntersecting ? start() : stop()));
+        },
+        { threshold: 0.15 }
+      );
+      obs.observe(scene);
+    } else {
+      start();
+    }
+  })();
 })();
