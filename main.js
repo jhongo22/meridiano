@@ -94,10 +94,11 @@
       const slot = schedule[parts.weekday];
       const textEl = openStatus.querySelector("span:last-child");
       if (textEl) {
-        textEl.textContent =
-          slot && mins >= slot[0] && mins < slot[1]
-            ? "Taproom abierto ahora · Quinta Camacho"
-            : "Taproom cerrado ahora · Abre Mar 3:00 p. m.";
+        const isOpen = Boolean(slot && mins >= slot[0] && mins < slot[1]);
+        openStatus.classList.toggle("is-closed", !isOpen);
+        textEl.textContent = isOpen
+          ? "Taproom abierto ahora · Quinta Camacho"
+          : "Taproom cerrado ahora · Abre Mar 3:00 p. m.";
       }
     } catch (_) {}
   }
@@ -121,20 +122,20 @@
     reveals.forEach((el) => el.classList.add("is-visible"));
   }
 
-  // 6. Parallax suave en el grabado del Hero
+  // 6. Parallax suave en la fotografía del Hero
   const heroBox = document.getElementById("heroVisual");
-  const heroSvg = heroBox ? heroBox.querySelector(".hero-svg") : null;
-  if (heroBox && heroSvg && !reducedMotion && window.matchMedia("(pointer: fine)").matches) {
+  const heroPhoto = heroBox ? heroBox.querySelector(".hero-photo") : null;
+  if (heroBox && heroPhoto && !reducedMotion && window.matchMedia("(pointer: fine)").matches) {
     heroBox.addEventListener("pointermove", (e) => {
       const r = heroBox.getBoundingClientRect();
       const nx = (e.clientX - r.left) / r.width - 0.5;
       const ny = (e.clientY - r.top) / r.height - 0.5;
-      heroSvg.style.setProperty("--px", `${(nx * 10).toFixed(2)}px`);
-      heroSvg.style.setProperty("--py", `${(ny * 8).toFixed(2)}px`);
+      heroPhoto.style.setProperty("--px", `${(nx * 10).toFixed(2)}px`);
+      heroPhoto.style.setProperty("--py", `${(ny * 8).toFixed(2)}px`);
     });
     heroBox.addEventListener("pointerleave", () => {
-      heroSvg.style.setProperty("--px", "0px");
-      heroSvg.style.setProperty("--py", "0px");
+      heroPhoto.style.setProperty("--px", "0px");
+      heroPhoto.style.setProperty("--py", "0px");
     });
   }
 
